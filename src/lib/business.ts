@@ -10,8 +10,8 @@ export const business = {
     "A nutrition-focused meal subscription platform designed to make healthier eating simpler and more consistent.",
 
   /** Replace before launch — used for mailto: and Contact/Footer */
-  supportEmail: "[BUSINESS_SUPPORT_EMAIL]",
-  phone: "[BUSINESS_PHONE]",
+  supportEmail: "amjathsz03@gmail.com",
+  phone: "+91 77366 01148",
   address: "[BUSINESS_ADDRESS]",
   serviceAreaNote:
     "[ACTUAL_DELIVERY_AREAS] — Delivery coverage is confirmed in the FooBite app based on your address and available kitchens.",

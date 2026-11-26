@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CtaLink } from "./CtaLink";
 import { Reveal } from "./Reveal";
+import { isPlaceholder } from "@/lib/business";
 import type { MealPlan } from "@/lib/plans";
 import { planOptionsLabel } from "@/lib/plans";
 
@@ -175,6 +176,7 @@ export function AppFrame({
 }
 
 export function Placeholder({ children }: { children: string }) {
+  if (!isPlaceholder(children)) return <>{children}</>;
   return <span className="placeholder-mark">{children}</span>;
 }
 

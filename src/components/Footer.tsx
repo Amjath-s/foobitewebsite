@@ -12,6 +12,7 @@ const navLinks = [
 
 const legalLinks = [
   { href: "/privacy-policy", label: "Privacy Policy" },
+  { href: "/delete-account", label: "Delete Account" },
   { href: "/terms", label: "Terms & Conditions" },
   { href: "/refund-policy", label: "Cancellation & Refund Policy" },
   { href: "/shipping-policy", label: "Shipping / Delivery Policy" },
@@ -70,11 +71,11 @@ export function Footer() {
                 href={supportMailto({ subject: "FooBite inquiry" })}
                 className="transition-colors hover:text-white"
               >
-                <span className="placeholder-mark">{business.supportEmail}</span>
+                {business.supportEmail}
               </a>
             </p>
             <p>
-              <span className="placeholder-mark">{business.phone}</span>
+              {business.phone}
             </p>
           </div>
         </div>
